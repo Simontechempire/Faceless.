@@ -3,8 +3,6 @@ name: Clone and rebrand source
 on:
   push:
     branches: [main]
-    paths:
-      - '.github/workflows/clone-source.yml'
   workflow_dispatch:
 
 permissions:
